@@ -36,7 +36,7 @@ else:
     # Si tiene 2 valores (escala de grises), mostrar directamente
     plt.imshow(imagen_a_mostrar)
 
-# 8. Mostrar recorte y comparación de Kurumi en 3 columnas
+# Mostrar recorte y comparación de Kurumi en 3 columnas
 fig, axes = plt.subplots(1, 3, figsize=(15, 5))
 
 recorte = image_kurumi[100:300, 400:600]

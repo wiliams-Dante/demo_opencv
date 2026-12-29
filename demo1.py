@@ -19,7 +19,6 @@ image_data_photo = np.asarray(bytearray(resp_photo.read()), dtype="uint8")
 image = cv2.imdecode(image_data, cv2.IMREAD_UNCHANGED)    
 image_photo = cv2.imdecode(image_data_photo, cv2.IMREAD_COLOR)  
 
-# 4. Leer la imagen guardada en tu disco duro
 image_kurumi = cv2.imread(kurumi)
 
 print("--- Respuestas de internet ---")
